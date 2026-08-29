@@ -1,0 +1,49 @@
+.add-users {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 255, 0.107);
+
+  .formbox {
+    background-color: white;
+    padding: 20px;
+    width: 430px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    input,select,textarea {
+      margin-bottom: 15px;
+      padding: 10px;
+      font-size: 14px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      outline: none;
+    }
+select{
+      width: 90%;
+      margin: 10px auto;
+}
+textarea{
+    width: 90%;
+    margin: auto;
+    margin :10px auto;
+}
+    button {
+      padding: 10px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 15px;
+
+     
+    }
+  }
+}

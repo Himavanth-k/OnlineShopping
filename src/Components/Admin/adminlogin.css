@@ -1,0 +1,65 @@
+.formbox {
+    width: 100%;
+    padding: 10px 0;
+
+    form {
+        width: 100%;
+    }
+
+    input {
+        display: block;
+        width: 90%;
+        margin: 12px auto;
+        padding: 12px 14px;
+        border: 1px solid #dcdcdc;
+        border-radius: 6px;
+        font-size: 14px;
+        outline: none;
+        transition: 0.3s ease;
+    }
+
+    input:focus {
+        border-color: #4a90e2;
+        box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
+    }
+
+    button {
+        display: block;
+        width: 50%;
+        margin: 30px auto;
+        padding: 12px;
+        border: none;
+        border-radius: 6px;
+        background: #4a90e2;
+        color: white;
+        font-size: 15px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: 0.3s ease;
+    }
+
+    button:hover {
+        background: #357abd;
+    }
+
+    a {
+        display: block;
+        text-align: right;
+        margin-top: 15px;
+        font-size: 13px;
+        text-decoration: none;
+        color: #4a90e2;
+        cursor: pointer;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+}
+
+@media (max-width: 768px) {
+    .landingpage .container {
+        width: 90%;
+        height: auto;
+    }
+}

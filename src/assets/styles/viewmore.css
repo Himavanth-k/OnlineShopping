@@ -1,0 +1,86 @@
+.viewmore {
+  display: flex;
+  width: 100%;
+  padding: 60px;
+  gap: 40px;
+  background: linear-gradient(to right, #f8f9fb, #eef1f5);
+  font-family: Arial, sans-serif;
+}
+
+.viewmore .left {
+  width: 50%;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.viewmore .left:hover {
+  transform: scale(1.02);
+}
+
+.viewmore .left img {
+  max-width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+}
+
+.viewmore .right {
+  width: 50%;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.viewmore .title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #222;
+}
+
+.viewmore .category {
+  font-size: 14px;
+  color: #777;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.viewmore .price {
+  font-size: 22px;
+  color: #000;
+  font-weight: bold;
+}
+
+.viewmore .description {
+  line-height: 1.6;
+  color: #555;
+}
+
+.viewmore .rating {
+  font-size: 15px;
+  color: #444;
+}
+
+.viewmore .right button {
+  width: 160px;
+  padding: 10px;
+  border: none;
+  background: black;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.viewmore .right button:hover {
+  background: #444;
+  transform: translateY(-2px);
+}
